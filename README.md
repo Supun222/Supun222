@@ -1,35 +1,85 @@
-### Hi there 👋, I'm Supun Nisala
-#### I am a Full-Stack Developer.
-##### Work Station
-![My Work Station](https://github.com/Supun222/Supun222/blob/main/WorkStation.jpg)
+<div align="center">
 
-I am from Sri Lanka. Currently Under graduating Management & Information Technology at University of Kelaniya, Sri Lanka.  
+# Hi there 👋, I'm Supun Nisala
+### Full-Stack Developer | MIT Undergraduate at University of Kelaniya 🇱🇰
 
-Skills: JavaScript / Elixir / Java / Python / C# / C++ / HTML / CSS / ASP.Net
+[![Profile Views](https://komarev.com/ghpvc/?username=Supun222&style=for-the-badge&color=70a5fd)](https://github.com/Supun222)
 
-OS: Linux and Windows
+<br/>
 
-Frameworks: React / Express / Springboot / Phoenix / Fastapi / Taildwind CSS / Surface UI / .Net / NestJS
+[![Website](https://img.shields.io/badge/Website-supunnisala.com-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://supunnisala.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/supun-gunasekara-70a156214/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC64sGJB7WGoht74KIYGfpCA)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/supun_nisala/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/supun.nisala.7)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:supunnisala12345@gmail.com)
 
-- 🌱 I’m currently learning new technologies : Fastapi, NestJS
-- 📫 How to reach me: supunnisala12345@gmail.com
-- ⚡ Fun fact: Life is cool with Coding  
+</div>
 
+---
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/Supun222)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/supun-gunasekara-70a156214//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/supun.nisala.7)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/https://www.instagram.com/supun_nisala//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg' alt='YouTube' height='40'>](https://www.youtube.com/channel/https://www.youtube.com/channel/UC64sGJB7WGoht74KIYGfpCA)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](supunnisala.com)  
+### 👨‍💻 About Me
 
-<a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> 
+- 🎓 Currently pursuing an undergraduate degree in **Management & Information Technology** at the **University of Kelaniya, Sri Lanka**.
+- 🌱 Currently diving deeper into **FastAPI** and **NestJS**.
+- 📫 Reach me at **[supunnisala12345@gmail.com](mailto:supunnisala12345@gmail.com)** or visit **[supunnisala.com](https://supunnisala.com)**.
+- ⚡ Fun fact: *Life is cool with Coding.*
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Supun222)](https://github.com/ryo-ma/github-profile-trophy)
+---
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Supun222)](https://github.com/anuraghazra/github-readme-stats)
+### 🛠️ Tech Stack
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Supun222&show_icons=true&count_private=true)  
+**Languages**  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=for-the-badge&logo=elixir&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=Supun222)  
+**Frameworks & Libraries**  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Phoenix](https://img.shields.io/badge/Phoenix-FD4F00?style=for-the-badge&logo=phoenixframework&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Surface UI](https://img.shields.io/badge/Surface_UI-4B275F?style=for-the-badge&logo=elixir&logoColor=white)
 
-![GitHub metrics](https://metrics.lecoq.io/Supun222)  
+**Operating Systems**  
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
-![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=Supun222)  
+---
 
-![Profile views](https://gpvc.arturio.dev/Supun222)  
+### 🖥️ My Workstation
+
+<div align="center">
+  <img src="https://github.com/Supun222/Supun222/blob/main/WorkStation.jpg?raw=true" alt="My Work Station" width="650" />
+</div>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Supun222&theme=tokyonight&no-frame=true&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+
+<br/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Supun222&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Supun222&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<br/>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Supun222&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Supun222&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
