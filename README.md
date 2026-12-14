@@ -59,18 +59,6 @@
 
 ---
 
-### 🚀 Featured AI & ML Projects
-
-| Project | Focus | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Generative AI Model Evaluation** | Benchmarking & evaluation pipeline for generative models | Python, PyTorch, Hugging Face | [Repo](#) |
-| **End-to-End ML Inference API** | Containerized model serving with automated preprocessing | FastAPI, Docker, scikit-learn | [Repo](#) |
-| **RAG / LLM Application** | Retrieval-augmented Q&A system with vector search | Python, FastAPI, React | [Repo](#) |
-
-> *Replace the placeholder rows above with your pinned repositories as you build them.*
-
----
-
 ### 🖥️ My Workstation
 
 <div align="center">
